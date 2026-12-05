@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:57:00.018Z",
+  "generated": "2026-12-05T05:03:42.442Z",
   "total": 906,
   "sources": {
     "artic": 355,
@@ -2912,6 +2912,28 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-120172",
+      "title": "Penitent Saint Peter",
+      "artist": "Jusepe de Ribera",
+      "year": 1632,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/120172",
+      "image": "https://www.artic.edu/iiif/2/d51eb11c-da63-0888-0a59-6a5ef0631142/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-26650",
+      "title": "On a Balcony",
+      "artist": "メアリー・カサット",
+      "year": 1879,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/26650",
+      "image": "https://www.artic.edu/iiif/2/f0150d21-33ab-f6ea-0d4d-32d459f091fe/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-25832",
       "title": "Jean Renoir Sewing",
       "artist": "ピエール＝オーギュスト・ルノワール",
@@ -3055,17 +3077,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-26650",
-      "title": "On a Balcony",
-      "artist": "メアリー・カサット",
-      "year": 1879,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/26650",
-      "image": "https://www.artic.edu/iiif/2/f0150d21-33ab-f6ea-0d4d-32d459f091fe/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-65509",
       "title": "The Feast in the House of Simon",
       "artist": "エル・グレコ",
@@ -3129,17 +3140,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/111620",
       "image": "https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-120172",
-      "title": "Penitent Saint Peter",
-      "artist": "Jusepe de Ribera",
-      "year": 1632,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/120172",
-      "image": "https://www.artic.edu/iiif/2/d51eb11c-da63-0888-0a59-6a5ef0631142/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
