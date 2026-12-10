@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:25:02.436Z",
+  "generated": "2026-12-10T11:56:38.699Z",
   "total": 906,
   "sources": {
     "artic": 355,
@@ -316,17 +316,6 @@
       "wikiUrl": "https://ja.wikipedia.org/wiki/ファン・ゴッホの寝室"
     },
     {
-      "id": "artic-111377",
-      "title": "日曜日の夕食のために",
-      "artist": "William Michael Harnett",
-      "year": 1888,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111377",
-      "image": "https://www.artic.edu/iiif/2/3cea045a-92d6-36cf-1508-2c99ea740218/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-154496",
       "title": "ノーンズ博士のラック絵",
       "artist": "Attributed to William A. Mitchell",
@@ -338,6 +327,17 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-111377",
+      "title": "日曜日の夕食のために",
+      "artist": "William Michael Harnett",
+      "year": 1888,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111377",
+      "image": "https://www.artic.edu/iiif/2/3cea045a-92d6-36cf-1508-2c99ea740218/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-74967",
       "title": "星を集める運命の女神たち",
       "artist": "Elihu Vedder",
@@ -346,17 +346,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/74967",
       "image": "https://www.artic.edu/iiif/2/94105fa4-8d1c-cbbd-bd02-80d77e8f0a84/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-61146",
-      "title": "J・エリス・ボナムの肖像",
-      "artist": "William Bonnell",
-      "year": 1825,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/61146",
-      "image": "https://www.artic.edu/iiif/2/77da3827-005a-2149-c590-34d31fdfa83c/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -379,6 +368,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/61139",
       "image": "https://www.artic.edu/iiif/2/29ed4a54-868c-a158-f574-cddfdffe809c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-61146",
+      "title": "J・エリス・ボナムの肖像",
+      "artist": "William Bonnell",
+      "year": 1825,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/61146",
+      "image": "https://www.artic.edu/iiif/2/77da3827-005a-2149-c590-34d31fdfa83c/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -437,17 +437,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-561",
-      "title": "家族の演奏会",
-      "artist": "ヤン・ステーン",
-      "year": 1666,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/561",
-      "image": "https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-217536",
       "title": "馬小屋（キリスト降誕）",
       "artist": "Neapolitan",
@@ -478,6 +467,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/153194",
       "image": "https://www.artic.edu/iiif/2/4a99abd8-4f62-3482-3670-c783892e4a41/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-561",
+      "title": "家族の演奏会",
+      "artist": "ヤン・ステーン",
+      "year": 1666,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/561",
+      "image": "https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -646,17 +646,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-14313",
-      "title": "チェルシーの店",
-      "artist": "ジェームズ・マクニール・ホイッスラー",
-      "year": 1900,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/14313",
-      "image": "https://www.artic.edu/iiif/2/258cd64d-9d9a-f878-ffd5-aa017ca05300/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-14506",
       "title": "格子模様の翅の蝶",
       "artist": "ジェームズ・マクニール・ホイッスラー",
@@ -665,6 +654,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/14506",
       "image": "https://www.artic.edu/iiif/2/dffd03a4-6c3c-c6c8-6f28-af538d3b74c2/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-14313",
+      "title": "チェルシーの店",
+      "artist": "ジェームズ・マクニール・ホイッスラー",
+      "year": 1900,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/14313",
+      "image": "https://www.artic.edu/iiif/2/258cd64d-9d9a-f878-ffd5-aa017ca05300/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -679,17 +679,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-14493",
-      "title": "蝶",
-      "artist": "ジェームズ・マクニール・ホイッスラー",
-      "year": 1899,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/14493",
-      "image": "https://www.artic.edu/iiif/2/50cc85c9-142d-1208-3a74-9e846c4bc961/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-113070",
       "title": "「黒のアレンジメント第2番」習作（表）／「肉色とピンクのシンフォニー」習作（裏）",
       "artist": "ジェームズ・マクニール・ホイッスラー",
@@ -698,6 +687,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/113070",
       "image": "https://www.artic.edu/iiif/2/7f401f24-8877-e887-53cb-880663ed8907/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-14493",
+      "title": "蝶",
+      "artist": "ジェームズ・マクニール・ホイッスラー",
+      "year": 1899,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/14493",
+      "image": "https://www.artic.edu/iiif/2/50cc85c9-142d-1208-3a74-9e846c4bc961/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -844,6 +844,17 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-250451",
+      "title": "トスカーナ、キウージ近郊の風景",
+      "artist": "Alexandre Desgoffe",
+      "year": 1841,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/250451",
+      "image": "https://www.artic.edu/iiif/2/d3cf298a-1868-3274-1b50-a484ce1462c9/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-250450",
       "title": "アリッチャのキージ荘の公園の階段",
       "artist": "Alexandre Calame",
@@ -863,17 +874,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/250453",
       "image": "https://www.artic.edu/iiif/2/5e02eebd-547f-28d1-508e-5a6d56453110/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-250451",
-      "title": "トスカーナ、キウージ近郊の風景",
-      "artist": "Alexandre Desgoffe",
-      "year": 1841,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/250451",
-      "image": "https://www.artic.edu/iiif/2/d3cf298a-1868-3274-1b50-a484ce1462c9/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -907,6 +907,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/278674",
       "image": "https://www.artic.edu/iiif/2/67fa8011-2055-6746-e96c-35578946d647/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-16156",
+      "title": "荒野に入る洗礼者ヨハネ",
+      "artist": "Giovanni di Paolo",
+      "year": 1460,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/16156",
+      "image": "https://www.artic.edu/iiif/2/287ea0c4-1976-46b6-d3e0-5f24db2d95ae/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -962,17 +973,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/131901",
       "image": "https://www.artic.edu/iiif/2/af55c636-a584-e216-f785-f2c43fdf68a9/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-16156",
-      "title": "荒野に入る洗礼者ヨハネ",
-      "artist": "Giovanni di Paolo",
-      "year": 1460,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16156",
-      "image": "https://www.artic.edu/iiif/2/287ea0c4-1976-46b6-d3e0-5f24db2d95ae/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1218,17 +1218,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-14598",
-      "title": "サント＝アドレスの浜辺",
-      "artist": "クロード・モネ",
-      "year": 1867,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/14598",
-      "image": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-14620",
       "title": "プールヴィルの断崖の散歩道",
       "artist": "クロード・モネ",
@@ -1237,6 +1226,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/14620",
       "image": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-14598",
+      "title": "サント＝アドレスの浜辺",
+      "artist": "クロード・モネ",
+      "year": 1867,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/14598",
+      "image": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1295,6 +1295,17 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-183293",
+      "title": "孤独",
+      "artist": "Joshua Shaw",
+      "year": 1818,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/183293",
+      "image": "https://www.artic.edu/iiif/2/63e18e3e-35a6-699c-a824-d75228c2f1fa/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-863",
       "title": "廃墟のある田園風景",
       "artist": "Adriaen van de Velde",
@@ -1303,6 +1314,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/863",
       "image": "https://www.artic.edu/iiif/2/a34d9d72-c4ec-0750-389e-a01215c9aab0/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-862",
+      "title": "ある芸術家の肖像",
+      "artist": "Follower of Frans Hals",
+      "year": 1644,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/862",
+      "image": "https://www.artic.edu/iiif/2/c95d58bf-fe9e-e5bb-2c71-ab8bad984759/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1317,69 +1339,47 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-110661",
-      "title": "自画像",
-      "artist": "Frédéric Bazille",
-      "year": 1866,
+      "id": "artic-874",
+      "title": "風景画",
+      "artist": "Jean Charles Cazin",
+      "year": 1900,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/110661",
-      "image": "https://www.artic.edu/iiif/2/eb2cd58f-db63-0236-cebd-7ca8e63eda54/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/874",
+      "image": "https://www.artic.edu/iiif/2/3a34f988-f779-2e96-1786-8945b6b9c87d/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-149778",
-      "title": "平和と戦争の寓意",
-      "artist": "Pompeo Girolamo Batoni",
-      "year": 1776,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/149778",
-      "image": "https://www.artic.edu/iiif/2/92ad2a28-eac9-e358-6e3c-1c1cf39efd91/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-898",
-      "title": "羊の未完習作",
-      "artist": "Constant Troyon",
-      "year": 1855,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/898",
-      "image": "https://www.artic.edu/iiif/2/e204d686-0e19-c10c-cf72-1000aae5be4a/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-154235",
-      "title": "窓辺の少女",
-      "artist": "Edvard Munch",
+      "id": "artic-876",
+      "title": "十月の日",
+      "artist": "Jean Charles Cazin",
       "year": 1893,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/154235",
-      "image": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/876",
+      "image": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-109780",
-      "title": "冬の愛",
-      "artist": "George Wesley Bellows",
-      "year": 1914,
-      "century": "20世紀",
+      "id": "artic-884",
+      "title": "休む虎",
+      "artist": "Pierre Andrieu",
+      "year": 1850,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/109780",
-      "image": "https://www.artic.edu/iiif/2/18ab0c35-e35c-0216-9afd-f93357920db1/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/884",
+      "image": "https://www.artic.edu/iiif/2/1bc44619-6b1d-5398-cf41-f4af38f6e17f/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-27281",
-      "title": "ポンパドゥール夫人",
-      "artist": "Amedeo Modigliani",
-      "year": 1915,
-      "century": "20世紀",
+      "id": "artic-883",
+      "title": "傷ついた雌ライオン",
+      "artist": "Pierre Andrieu",
+      "year": 1855,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/27281",
-      "image": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/883",
+      "image": "https://www.artic.edu/iiif/2/565dd29f-6c02-3f31-3db2-46902059f047/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1405,14 +1405,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-862",
-      "title": "ある芸術家の肖像",
-      "artist": "Follower of Frans Hals",
-      "year": 1644,
-      "century": "〜17世紀",
+      "id": "artic-110661",
+      "title": "自画像",
+      "artist": "Frédéric Bazille",
+      "year": 1866,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/862",
-      "image": "https://www.artic.edu/iiif/2/c95d58bf-fe9e-e5bb-2c71-ab8bad984759/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/110661",
+      "image": "https://www.artic.edu/iiif/2/eb2cd58f-db63-0236-cebd-7ca8e63eda54/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1424,6 +1424,72 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/122130",
       "image": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-149778",
+      "title": "平和と戦争の寓意",
+      "artist": "Pompeo Girolamo Batoni",
+      "year": 1776,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/149778",
+      "image": "https://www.artic.edu/iiif/2/92ad2a28-eac9-e358-6e3c-1c1cf39efd91/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-154235",
+      "title": "窓辺の少女",
+      "artist": "Edvard Munch",
+      "year": 1893,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/154235",
+      "image": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-196282",
+      "title": "The Prairie on Fire",
+      "artist": "Alvan Fisher",
+      "year": 1827,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/196282",
+      "image": "https://www.artic.edu/iiif/2/7951054b-f49a-6824-10ab-a3a301f39115/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-898",
+      "title": "羊の未完習作",
+      "artist": "Constant Troyon",
+      "year": 1855,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/898",
+      "image": "https://www.artic.edu/iiif/2/e204d686-0e19-c10c-cf72-1000aae5be4a/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-109780",
+      "title": "冬の愛",
+      "artist": "George Wesley Bellows",
+      "year": 1914,
+      "century": "20世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/109780",
+      "image": "https://www.artic.edu/iiif/2/18ab0c35-e35c-0216-9afd-f93357920db1/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-27281",
+      "title": "ポンパドゥール夫人",
+      "artist": "Amedeo Modigliani",
+      "year": 1915,
+      "century": "20世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/27281",
+      "image": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1471,17 +1537,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-183293",
-      "title": "孤独",
-      "artist": "Joshua Shaw",
-      "year": 1818,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/183293",
-      "image": "https://www.artic.edu/iiif/2/63e18e3e-35a6-699c-a824-d75228c2f1fa/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-185185",
       "title": "来たるスコール（夏のにわか雨のナハント海岸）",
       "artist": "Thomas Doughty",
@@ -1490,61 +1545,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/185185",
       "image": "https://www.artic.edu/iiif/2/28a7765b-fc38-1a56-87dd-cbcdb647fcdb/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-196282",
-      "title": "The Prairie on Fire",
-      "artist": "Alvan Fisher",
-      "year": 1827,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/196282",
-      "image": "https://www.artic.edu/iiif/2/7951054b-f49a-6824-10ab-a3a301f39115/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-876",
-      "title": "十月の日",
-      "artist": "Jean Charles Cazin",
-      "year": 1893,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/876",
-      "image": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-874",
-      "title": "風景画",
-      "artist": "Jean Charles Cazin",
-      "year": 1900,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/874",
-      "image": "https://www.artic.edu/iiif/2/3a34f988-f779-2e96-1786-8945b6b9c87d/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-883",
-      "title": "傷ついた雌ライオン",
-      "artist": "Pierre Andrieu",
-      "year": 1855,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/883",
-      "image": "https://www.artic.edu/iiif/2/565dd29f-6c02-3f31-3db2-46902059f047/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-884",
-      "title": "休む虎",
-      "artist": "Pierre Andrieu",
-      "year": 1850,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/884",
-      "image": "https://www.artic.edu/iiif/2/1bc44619-6b1d-5398-cf41-f4af38f6e17f/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1779,17 +1779,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-16564",
-      "title": "ジヴェルニー近くのセーヌ川の支流（霧）",
-      "artist": "クロード・モネ",
-      "year": 1897,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16564",
-      "image": "https://www.artic.edu/iiif/2/838d8c33-a3b4-68ea-587b-87ceec2011af/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-16584",
       "title": "ロンドン、国会議事堂",
       "artist": "クロード・モネ",
@@ -1798,6 +1787,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/16584",
       "image": "https://www.artic.edu/iiif/2/03930df3-1e6c-eeca-8660-c0b22ca477ff/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-16564",
+      "title": "ジヴェルニー近くのセーヌ川の支流（霧）",
+      "artist": "クロード・モネ",
+      "year": 1897,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/16564",
+      "image": "https://www.artic.edu/iiif/2/838d8c33-a3b4-68ea-587b-87ceec2011af/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1878,14 +1878,25 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-39560",
-      "title": "The Bathers",
-      "artist": "William Adolphe Bouguereau",
-      "year": 1884,
+      "id": "artic-889",
+      "title": "嵐の前に逃げる帆船",
+      "artist": "Jules Dupré",
+      "year": 1875,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/39560",
-      "image": "https://www.artic.edu/iiif/2/31f0a9a3-8a0d-44ed-6de8-66142b75c4c0/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/889",
+      "image": "https://www.artic.edu/iiif/2/80df29cd-493f-23c0-3e51-4ddc38b3f34f/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-895",
+      "title": "槍を持って雪中を進む男",
+      "artist": "Adolphe Schreyer",
+      "year": 1885,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/895",
+      "image": "https://www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1911,6 +1922,28 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-15708",
+      "title": "白髪の男の肖像",
+      "artist": "Henry Raeburn",
+      "year": 1820,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/15708",
+      "image": "https://www.artic.edu/iiif/2/51a56e7e-ffa2-bb9e-7f16-99bc0b4b4d66/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-19336",
+      "title": "復活",
+      "artist": "Cecco del Caravaggio",
+      "year": 1620,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/19336",
+      "image": "https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-20579",
       "title": "ヘラクレスとレルネーのヒュドラ",
       "artist": "Gustave Moreau",
@@ -1919,6 +1952,28 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/20579",
       "image": "https://www.artic.edu/iiif/2/2ae64c8a-266d-470a-a25a-c83127564636/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-39560",
+      "title": "The Bathers",
+      "artist": "William Adolphe Bouguereau",
+      "year": 1884,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/39560",
+      "image": "https://www.artic.edu/iiif/2/31f0a9a3-8a0d-44ed-6de8-66142b75c4c0/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-44017",
+      "title": "シャイイの風景",
+      "artist": "Frédéric Bazille",
+      "year": 1865,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/44017",
+      "image": "https://www.artic.edu/iiif/2/c4648834-49dd-3589-6ac3-66d41fd574ef/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1941,6 +1996,50 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/44742",
       "image": "https://www.artic.edu/iiif/2/12662645-5164-4bb1-cfec-3517a4c9779c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-51130",
+      "title": "真実を明かす時間",
+      "artist": "Pompeo Girolamo Batoni",
+      "year": 1745,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/51130",
+      "image": "https://www.artic.edu/iiif/2/39018e31-6200-f4e3-7fc0-17ef919a6723/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-64996",
+      "title": "ヴィーナスに叱られるユピテル",
+      "artist": "Abraham Janssens",
+      "year": 1617,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/64996",
+      "image": "https://www.artic.edu/iiif/2/06f3c07e-c180-00ef-1f0e-5f1325461459/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-84709",
+      "title": "Still Life with Game Fowl",
+      "artist": "Juan Sánchez Cotán",
+      "year": 1603,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/84709",
+      "image": "https://www.artic.edu/iiif/2/f2021182-1302-f76f-97f1-4e7850030e3b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111656",
+      "title": "Pardon in Brittany",
+      "artist": "Gaston La Touche",
+      "year": 1896,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111656",
+      "image": "https://www.artic.edu/iiif/2/3fa3855e-d7e7-d2a4-0f95-a38268026bad/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -1977,39 +2076,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-19336",
-      "title": "復活",
-      "artist": "Cecco del Caravaggio",
-      "year": 1620,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/19336",
-      "image": "https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-84709",
-      "title": "Still Life with Game Fowl",
-      "artist": "Juan Sánchez Cotán",
-      "year": 1603,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/84709",
-      "image": "https://www.artic.edu/iiif/2/f2021182-1302-f76f-97f1-4e7850030e3b/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-64996",
-      "title": "ヴィーナスに叱られるユピテル",
-      "artist": "Abraham Janssens",
-      "year": 1617,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/64996",
-      "image": "https://www.artic.edu/iiif/2/06f3c07e-c180-00ef-1f0e-5f1325461459/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-87643",
       "title": "墓の前の二人の弟子",
       "artist": "Henry Ossawa Tanner",
@@ -2018,17 +2084,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/87643",
       "image": "https://www.artic.edu/iiif/2/46ff0699-8905-a7d7-92f3-5210c2cc5e51/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-15708",
-      "title": "白髪の男の肖像",
-      "artist": "Henry Raeburn",
-      "year": 1820,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/15708",
-      "image": "https://www.artic.edu/iiif/2/51a56e7e-ffa2-bb9e-7f16-99bc0b4b4d66/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2043,39 +2098,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-51130",
-      "title": "真実を明かす時間",
-      "artist": "Pompeo Girolamo Batoni",
-      "year": 1745,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/51130",
-      "image": "https://www.artic.edu/iiif/2/39018e31-6200-f4e3-7fc0-17ef919a6723/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-889",
-      "title": "嵐の前に逃げる帆船",
-      "artist": "Jules Dupré",
-      "year": 1875,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/889",
-      "image": "https://www.artic.edu/iiif/2/80df29cd-493f-23c0-3e51-4ddc38b3f34f/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-895",
-      "title": "槍を持って雪中を進む男",
-      "artist": "Adolphe Schreyer",
-      "year": 1885,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/895",
-      "image": "https://www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-138",
       "title": "オランダの花売り娘",
       "artist": "George Hitchcock",
@@ -2087,25 +2109,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-111656",
-      "title": "Pardon in Brittany",
-      "artist": "Gaston La Touche",
-      "year": 1896,
-      "century": "18〜19世紀",
+      "id": "artic-65925",
+      "title": "ニューイングランドの終わり——ニューメキシコの始まり",
+      "artist": "Marsden Hartley",
+      "year": 1919,
+      "century": "20世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111656",
-      "image": "https://www.artic.edu/iiif/2/3fa3855e-d7e7-d2a4-0f95-a38268026bad/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-44017",
-      "title": "シャイイの風景",
-      "artist": "Frédéric Bazille",
-      "year": 1865,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/44017",
-      "image": "https://www.artic.edu/iiif/2/c4648834-49dd-3589-6ac3-66d41fd574ef/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/65925",
+      "image": "https://www.artic.edu/iiif/2/75fc3e47-9b94-5838-25ea-6c24620765d0/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2128,17 +2139,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/65930",
       "image": "https://www.artic.edu/iiif/2/2a328b12-cb68-19e8-3843-b2160f007813/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-65925",
-      "title": "ニューイングランドの終わり——ニューメキシコの始まり",
-      "artist": "Marsden Hartley",
-      "year": 1919,
-      "century": "20世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/65925",
-      "image": "https://www.artic.edu/iiif/2/75fc3e47-9b94-5838-25ea-6c24620765d0/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2296,17 +2296,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-20535",
-      "title": "エトルタ：ビーチとファレーズ・ダモン",
-      "artist": "クロード・モネ",
-      "year": 1885,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/20535",
-      "image": "https://www.artic.edu/iiif/2/350b7e7f-e1d8-e58b-8890-0ef6b04afe18/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-20701",
       "title": "ウォータールー橋、陽光の効果",
       "artist": "クロード・モネ",
@@ -2318,14 +2307,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-81545",
-      "title": "積み藁（夕暮れ、雪の効果）",
+      "id": "artic-20535",
+      "title": "エトルタ：ビーチとファレーズ・ダモン",
       "artist": "クロード・モネ",
-      "year": 1891,
+      "year": 1885,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/81545",
-      "image": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/20535",
+      "image": "https://www.artic.edu/iiif/2/350b7e7f-e1d8-e58b-8890-0ef6b04afe18/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2337,6 +2326,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/86998",
       "image": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-81545",
+      "title": "積み藁（夕暮れ、雪の効果）",
+      "artist": "クロード・モネ",
+      "year": 1891,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/81545",
+      "image": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2362,6 +2362,17 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-27984",
+      "title": "Woman before an Aquarium",
+      "artist": "Henri Matisse",
+      "year": 1923,
+      "century": "20世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/27984",
+      "image": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-111617",
       "title": "綿畑の小屋",
       "artist": "Horace Pippin",
@@ -2384,17 +2395,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-27984",
-      "title": "Woman before an Aquarium",
-      "artist": "Henri Matisse",
-      "year": 1923,
-      "century": "20世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/27984",
-      "image": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-62371",
       "title": "Madame Cezanne in a Yellow Chair",
       "artist": "Paul Cezanne",
@@ -2406,36 +2406,47 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-14574",
-      "title": "アンリ・ドガと姪ルシー・ドガ",
-      "artist": "エドガー・ドガ",
+      "id": "artic-100350",
+      "title": "戦車競走",
+      "artist": "Jean Léon Gérôme",
       "year": 1876,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/14574",
-      "image": "https://www.artic.edu/iiif/2/ba4d7ead-bd10-e02d-6f5f-613050d7062e/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/100350",
+      "image": "https://www.artic.edu/iiif/2/e728fa6d-c643-2b68-133d-74770ded12ef/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-53495",
-      "title": "A Witches' Sabbath",
-      "artist": "Cornelis Saftleven",
-      "year": 1660,
-      "century": "〜17世紀",
+      "id": "artic-497",
+      "title": "子に授乳する母（幸せな母）",
+      "artist": "Willem van Mieris",
+      "year": 1707,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/53495",
-      "image": "https://www.artic.edu/iiif/2/8cd4328f-da34-dec3-00f5-5810a747c8e8/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/497",
+      "image": "https://www.artic.edu/iiif/2/a9a3e2fa-f7a4-2713-00ed-909062cb48d7/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-62460",
-      "title": "テラス",
-      "artist": "Dutch; Delft",
-      "year": 1665,
-      "century": "〜17世紀",
+      "id": "artic-885",
+      "title": "馬上の将校",
+      "artist": "Jean Baptiste Edouard Detaille",
+      "year": 1877,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/62460",
-      "image": "https://www.artic.edu/iiif/2/086f1a92-1a07-1805-3321-d238009fcda0/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/885",
+      "image": "https://www.artic.edu/iiif/2/9c1e2826-e79b-4b4d-73f9-2ba8c8b00180/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-886",
+      "title": "三人の小さな女の子",
+      "artist": "Narcisse Virgile Diaz de la Peña",
+      "year": 1875,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/886",
+      "image": "https://www.artic.edu/iiif/2/8b526140-7667-b1df-97bb-2d0f6e1be095/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2461,58 +2472,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-59002",
-      "title": "ネミ湖周辺の思い出",
-      "artist": "ジャン＝バティスト＝カミーユ・コロー",
-      "year": 1865,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/59002",
-      "image": "https://www.artic.edu/iiif/2/25cae01d-82c7-7060-0070-643727437126/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-100350",
-      "title": "戦車競走",
-      "artist": "Jean Léon Gérôme",
+      "id": "artic-14574",
+      "title": "アンリ・ドガと姪ルシー・ドガ",
+      "artist": "エドガー・ドガ",
       "year": 1876,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/100350",
-      "image": "https://www.artic.edu/iiif/2/e728fa6d-c643-2b68-133d-74770ded12ef/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-133859",
-      "title": "エロイーズとアベラールの手紙を読む貴婦人",
-      "artist": "Bernard d'Agesci",
-      "year": 1790,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/133859",
-      "image": "https://www.artic.edu/iiif/2/8115bdb2-1a8c-bb25-a37b-5f804f3a84a9/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-877",
-      "title": "風景画",
-      "artist": "ジャン＝バティスト＝カミーユ・コロー",
-      "year": 1870,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/877",
-      "image": "https://www.artic.edu/iiif/2/1501b057-0441-f1fa-e949-298b06ec6270/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-887",
-      "title": "人物のいる風景",
-      "artist": "Narcisse Virgile Diaz de la Peña",
-      "year": 1875,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/887",
-      "image": "https://www.artic.edu/iiif/2/ad3280c6-611a-c136-29b8-8f303a02f416/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/14574",
+      "image": "https://www.artic.edu/iiif/2/ba4d7ead-bd10-e02d-6f5f-613050d7062e/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2538,6 +2505,28 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-53495",
+      "title": "A Witches' Sabbath",
+      "artist": "Cornelis Saftleven",
+      "year": 1660,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/53495",
+      "image": "https://www.artic.edu/iiif/2/8cd4328f-da34-dec3-00f5-5810a747c8e8/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-59002",
+      "title": "ネミ湖周辺の思い出",
+      "artist": "ジャン＝バティスト＝カミーユ・コロー",
+      "year": 1865,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/59002",
+      "image": "https://www.artic.edu/iiif/2/25cae01d-82c7-7060-0070-643727437126/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-62042",
       "title": "Still Life with Dead Game, Fruits, and Vegetables in a Market",
       "artist": "Frans Snyders",
@@ -2549,25 +2538,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-110673",
-      "title": "悲しみの聖母",
-      "artist": "Workshop of Dieric Bouts",
-      "year": 1500,
+      "id": "artic-62460",
+      "title": "テラス",
+      "artist": "Dutch; Delft",
+      "year": 1665,
       "century": "〜17世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/110673",
-      "image": "https://www.artic.edu/iiif/2/66c1797f-b87e-8736-cdf6-c490bd34863b/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-160030",
-      "title": "The Ecstasy of Saint Francis",
-      "artist": "Giovanni Baglione",
-      "year": 1601,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/160030",
-      "image": "https://www.artic.edu/iiif/2/107dd824-9ae2-b091-9787-5901d5e300da/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/62460",
+      "image": "https://www.artic.edu/iiif/2/086f1a92-1a07-1805-3321-d238009fcda0/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2582,47 +2560,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-886",
-      "title": "三人の小さな女の子",
-      "artist": "Narcisse Virgile Diaz de la Peña",
-      "year": 1875,
-      "century": "18〜19世紀",
+      "id": "artic-110673",
+      "title": "悲しみの聖母",
+      "artist": "Workshop of Dieric Bouts",
+      "year": 1500,
+      "century": "〜17世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/886",
-      "image": "https://www.artic.edu/iiif/2/8b526140-7667-b1df-97bb-2d0f6e1be095/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-497",
-      "title": "子に授乳する母（幸せな母）",
-      "artist": "Willem van Mieris",
-      "year": 1707,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/497",
-      "image": "https://www.artic.edu/iiif/2/a9a3e2fa-f7a4-2713-00ed-909062cb48d7/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-663",
-      "title": "Alice",
-      "artist": "William Merritt Chase",
-      "year": 1892,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/663",
-      "image": "https://www.artic.edu/iiif/2/91fcc71a-50eb-f418-85f5-d11fc81e8d83/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-885",
-      "title": "馬上の将校",
-      "artist": "Jean Baptiste Edouard Detaille",
-      "year": 1877,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/885",
-      "image": "https://www.artic.edu/iiif/2/9c1e2826-e79b-4b4d-73f9-2ba8c8b00180/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/110673",
+      "image": "https://www.artic.edu/iiif/2/66c1797f-b87e-8736-cdf6-c490bd34863b/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2634,6 +2579,61 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/110782",
       "image": "https://www.artic.edu/iiif/2/7ee5e05c-9dfa-ef87-2dd9-2696da7dbc74/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-133859",
+      "title": "エロイーズとアベラールの手紙を読む貴婦人",
+      "artist": "Bernard d'Agesci",
+      "year": 1790,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/133859",
+      "image": "https://www.artic.edu/iiif/2/8115bdb2-1a8c-bb25-a37b-5f804f3a84a9/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-160030",
+      "title": "The Ecstasy of Saint Francis",
+      "artist": "Giovanni Baglione",
+      "year": 1601,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/160030",
+      "image": "https://www.artic.edu/iiif/2/107dd824-9ae2-b091-9787-5901d5e300da/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-877",
+      "title": "風景画",
+      "artist": "ジャン＝バティスト＝カミーユ・コロー",
+      "year": 1870,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/877",
+      "image": "https://www.artic.edu/iiif/2/1501b057-0441-f1fa-e949-298b06ec6270/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-887",
+      "title": "人物のいる風景",
+      "artist": "Narcisse Virgile Diaz de la Peña",
+      "year": 1875,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/887",
+      "image": "https://www.artic.edu/iiif/2/ad3280c6-611a-c136-29b8-8f303a02f416/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-663",
+      "title": "Alice",
+      "artist": "William Merritt Chase",
+      "year": 1892,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/663",
+      "image": "https://www.artic.edu/iiif/2/91fcc71a-50eb-f418-85f5-d11fc81e8d83/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2681,58 +2681,14 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-81503",
-      "title": "ライオンに襲われるアラブの騎手",
-      "artist": "ウジェーヌ・ドラクロワ",
-      "year": 1850,
+      "id": "artic-893",
+      "title": "風景画",
+      "artist": "Théodore Rousseau",
+      "year": 1855,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/81503",
-      "image": "https://www.artic.edu/iiif/2/c4b0d9da-e89a-df7f-904a-9550697c11f5/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-16362",
-      "title": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
-      "artist": "Francisco José de Goya y Lucientes",
-      "year": 1811,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16362",
-      "image": "https://www.artic.edu/iiif/2/622998f1-73f9-4c96-08cf-60bda7c9ce4b/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-27764",
-      "title": "来たる嵐",
-      "artist": "Eugène-Louis Boudin",
-      "year": 1864,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/27764",
-      "image": "https://www.artic.edu/iiif/2/04cb7292-b20b-b313-2c08-19e685b70e7e/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-43211",
-      "title": "デルフト旧教会の内部",
-      "artist": "Emanuel de Witte",
-      "year": 1685,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/43211",
-      "image": "https://www.artic.edu/iiif/2/0905c8a0-b2f1-b534-fa37-0f1aa016bec5/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-119264",
-      "title": "Head of a Guillotined Man",
-      "artist": "Jean Louis André Théodore Géricault",
-      "year": 1818,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/119264",
-      "image": "https://www.artic.edu/iiif/2/2b1cba5a-f194-266b-5357-b437fada0b3b/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/893",
+      "image": "https://www.artic.edu/iiif/2/3527f037-a9b2-9253-1a92-dcd281b54340/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2747,14 +2703,36 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-111441",
-      "title": "東方三博士の礼拝",
-      "artist": "Workshop of Cornelis Engebrechtsz.",
-      "year": 1525,
+      "id": "artic-867",
+      "title": "衛兵所",
+      "artist": "David Teniers the Younger",
+      "year": 1650,
       "century": "〜17世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111441",
-      "image": "https://www.artic.edu/iiif/2/d4167bca-367c-481b-a5df-2f5aa51e7280/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/867",
+      "image": "https://www.artic.edu/iiif/2/18adfd19-6c76-989e-36ae-1343aa15701b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-896",
+      "title": "市場への道",
+      "artist": "Constant Troyon",
+      "year": 1859,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/896",
+      "image": "https://www.artic.edu/iiif/2/6aaa3537-abbf-f49e-877f-4d8e8e4d50c2/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-897",
+      "title": "ノルマンディーの牧草地",
+      "artist": "Constant Troyon",
+      "year": 1852,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/897",
+      "image": "https://www.artic.edu/iiif/2/5ae91cbf-66c5-cf9b-f355-629e458cb063/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2780,6 +2758,17 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-16362",
+      "title": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
+      "artist": "Francisco José de Goya y Lucientes",
+      "year": 1811,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/16362",
+      "image": "https://www.artic.edu/iiif/2/622998f1-73f9-4c96-08cf-60bda7c9ce4b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-21682",
       "title": "静物",
       "artist": "Pieter Claesz",
@@ -2788,72 +2777,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/21682",
       "image": "https://www.artic.edu/iiif/2/574695d5-6bf3-fe58-a1d5-e6cbb5e10c77/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-111649",
-      "title": "イサクを献げるアブラハム",
-      "artist": "David Teniers the Younger",
-      "year": 1656,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111649",
-      "image": "https://www.artic.edu/iiif/2/11f33728-685f-c85c-2326-cd0e42536044/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-64920",
-      "title": "タルクィニウスとルクレティア",
-      "artist": "ティントレット",
-      "year": 1580,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/64920",
-      "image": "https://www.artic.edu/iiif/2/84bc6762-6a64-dde5-5dc3-ec31c75aa32b/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-110242",
-      "title": "聖ヒエロニムスの誘惑",
-      "artist": "Giorgio Vasari",
-      "year": 1548,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/110242",
-      "image": "https://www.artic.edu/iiif/2/8b529ec9-7a47-28bf-8d09-3c993fa5d4aa/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-23972",
-      "title": "幼い洗礼者ヨハネとともにある聖母子",
-      "artist": "Correggio",
-      "year": 1520,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/23972",
-      "image": "https://www.artic.edu/iiif/2/d63b9402-c42b-cce3-aa63-6d213ad621cd/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-184371",
-      "title": "キリストの降誕",
-      "artist": "Fra Bartolommeo",
-      "year": 1507,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/184371",
-      "image": "https://www.artic.edu/iiif/2/40fdb1d6-93fe-2916-78fb-f56a1ac261f1/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-867",
-      "title": "衛兵所",
-      "artist": "David Teniers the Younger",
-      "year": 1650,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/867",
-      "image": "https://www.artic.edu/iiif/2/18adfd19-6c76-989e-36ae-1343aa15701b/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -2868,36 +2791,113 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-893",
-      "title": "風景画",
-      "artist": "Théodore Rousseau",
-      "year": 1855,
-      "century": "18〜19世紀",
+      "id": "artic-23972",
+      "title": "幼い洗礼者ヨハネとともにある聖母子",
+      "artist": "Correggio",
+      "year": 1520,
+      "century": "〜17世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/893",
-      "image": "https://www.artic.edu/iiif/2/3527f037-a9b2-9253-1a92-dcd281b54340/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/23972",
+      "image": "https://www.artic.edu/iiif/2/d63b9402-c42b-cce3-aa63-6d213ad621cd/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-896",
-      "title": "市場への道",
-      "artist": "Constant Troyon",
-      "year": 1859,
+      "id": "artic-27764",
+      "title": "来たる嵐",
+      "artist": "Eugène-Louis Boudin",
+      "year": 1864,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/896",
-      "image": "https://www.artic.edu/iiif/2/6aaa3537-abbf-f49e-877f-4d8e8e4d50c2/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/27764",
+      "image": "https://www.artic.edu/iiif/2/04cb7292-b20b-b313-2c08-19e685b70e7e/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-897",
-      "title": "ノルマンディーの牧草地",
-      "artist": "Constant Troyon",
-      "year": 1852,
+      "id": "artic-43211",
+      "title": "デルフト旧教会の内部",
+      "artist": "Emanuel de Witte",
+      "year": 1685,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/43211",
+      "image": "https://www.artic.edu/iiif/2/0905c8a0-b2f1-b534-fa37-0f1aa016bec5/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-64920",
+      "title": "タルクィニウスとルクレティア",
+      "artist": "ティントレット",
+      "year": 1580,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/64920",
+      "image": "https://www.artic.edu/iiif/2/84bc6762-6a64-dde5-5dc3-ec31c75aa32b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-81503",
+      "title": "ライオンに襲われるアラブの騎手",
+      "artist": "ウジェーヌ・ドラクロワ",
+      "year": 1850,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/897",
-      "image": "https://www.artic.edu/iiif/2/5ae91cbf-66c5-cf9b-f355-629e458cb063/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/81503",
+      "image": "https://www.artic.edu/iiif/2/c4b0d9da-e89a-df7f-904a-9550697c11f5/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-110242",
+      "title": "聖ヒエロニムスの誘惑",
+      "artist": "Giorgio Vasari",
+      "year": 1548,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/110242",
+      "image": "https://www.artic.edu/iiif/2/8b529ec9-7a47-28bf-8d09-3c993fa5d4aa/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111441",
+      "title": "東方三博士の礼拝",
+      "artist": "Workshop of Cornelis Engebrechtsz.",
+      "year": 1525,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111441",
+      "image": "https://www.artic.edu/iiif/2/d4167bca-367c-481b-a5df-2f5aa51e7280/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111649",
+      "title": "イサクを献げるアブラハム",
+      "artist": "David Teniers the Younger",
+      "year": 1656,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111649",
+      "image": "https://www.artic.edu/iiif/2/11f33728-685f-c85c-2326-cd0e42536044/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-119264",
+      "title": "Head of a Guillotined Man",
+      "artist": "Jean Louis André Théodore Géricault",
+      "year": 1818,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/119264",
+      "image": "https://www.artic.edu/iiif/2/2b1cba5a-f194-266b-5357-b437fada0b3b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-184371",
+      "title": "キリストの降誕",
+      "artist": "Fra Bartolommeo",
+      "year": 1507,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/184371",
+      "image": "https://www.artic.edu/iiif/2/40fdb1d6-93fe-2916-78fb-f56a1ac261f1/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3099,171 +3099,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-57048",
-      "title": "The Old Temple",
-      "artist": "Hubert Robert",
-      "year": 1788,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/57048",
-      "image": "https://www.artic.edu/iiif/2/00fdacbb-872a-1091-3272-39967374ec07/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-87467",
-      "title": "Édouard Manet",
-      "artist": "アンリ・ファンタン＝ラトゥール",
-      "year": 1867,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/87467",
-      "image": "https://www.artic.edu/iiif/2/dd4f9115-150c-2f1a-0f37-50899553d6b4/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-81505",
-      "title": "Lion Hunt",
-      "artist": "ウジェーヌ・ドラクロワ",
-      "year": 1861,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/81505",
-      "image": "https://www.artic.edu/iiif/2/1299b0e5-6a3d-8039-087b-35bf03caea1a/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-81512",
-      "title": "Interrupted Reading",
-      "artist": "ジャン＝バティスト＝カミーユ・コロー",
-      "year": 1875,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/81512",
-      "image": "https://www.artic.edu/iiif/2/1c2d32a7-790c-501a-e124-00f28cf5052d/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-51577",
-      "title": "白いテーブルクロス",
-      "artist": "Jean Siméon Chardin",
-      "year": 1732,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/51577",
-      "image": "https://www.artic.edu/iiif/2/7085f5ee-b5da-bd9f-e8f9-b692be466ea0/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-75507",
-      "title": "静物　テーブルの一隅",
-      "artist": "アンリ・ファンタン＝ラトゥール",
-      "year": 1873,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/75507",
-      "image": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-84076",
-      "title": "カフェの歌手",
-      "artist": "エドガー・ドガ",
-      "year": 1879,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/84076",
-      "image": "https://www.artic.edu/iiif/2/a867af78-9a29-c75b-33ab-2f21a2d92b3f/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-27307",
-      "title": "パストレ夫人と息子",
-      "artist": "ジャック＝ルイ・ダヴィッド",
-      "year": 1792,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/27307",
-      "image": "https://www.artic.edu/iiif/2/72227c9e-413c-8930-477d-5a90e0a2123c/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-111317",
-      "title": "アメデー・ダヴィッド、パストレ伯爵",
-      "artist": "ジャン＝オーギュスト＝ドミニク・アングル",
-      "year": 1826,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111317",
-      "image": "https://www.artic.edu/iiif/2/8d119fd0-2f57-f20e-a3f5-a573904001e9/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-111559",
-      "title": "雄羊に乗る少年",
-      "artist": "Francisco José de Goya y Lucientes",
-      "year": 1787,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111559",
-      "image": "https://www.artic.edu/iiif/2/e54a695c-16df-cf45-9dd4-b517e8c32cc3/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-120172",
-      "title": "Penitent Saint Peter",
-      "artist": "Jusepe de Ribera",
-      "year": 1632,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/120172",
-      "image": "https://www.artic.edu/iiif/2/d51eb11c-da63-0888-0a59-6a5ef0631142/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-16398",
-      "title": "音楽の稽古",
-      "artist": "Jacob Ochtervelt",
-      "year": 1671,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16398",
-      "image": "https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-21934",
-      "title": "Kitchen Scene",
-      "artist": "ディエゴ・ベラスケス",
-      "year": 1622,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/21934",
-      "image": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-111620",
-      "title": "The Abduction of the Sabine Women",
-      "artist": "Luca Giordano",
-      "year": 1680,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111620",
-      "image": "https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-100352",
-      "title": "African Chief",
-      "artist": "Mariano Fortuny y Marsal",
-      "year": 1870,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/100352",
-      "image": "https://www.artic.edu/iiif/2/c54a8b04-9034-37cf-6dbc-13a4f6f17706/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-81566",
       "title": "芸術とミューズに愛された聖なる森",
       "artist": "Pierre Puvis de Chavannes",
@@ -3272,50 +3107,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/81566",
       "image": "https://www.artic.edu/iiif/2/94bfb508-31cc-7c9f-63a9-5478c826129a/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-5304",
-      "title": "Homer Dictating",
-      "artist": "Pier Francesco Mola",
-      "year": 1665,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/5304",
-      "image": "https://www.artic.edu/iiif/2/8eed2fbf-5090-4fb2-8f7a-74e97c8e6eaf/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-109926",
-      "title": "風景：森を見下ろす窓",
-      "artist": "Édouard Vuillard",
-      "year": 1899,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/109926",
-      "image": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-76571",
-      "title": "View of Cotopaxi",
-      "artist": "フレデリック・エドウィン・チャーチ",
-      "year": 1857,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/76571",
-      "image": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-80499",
-      "title": "Dorothea and Francesca",
-      "artist": "Cecilia Beaux",
-      "year": 1898,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/80499",
-      "image": "https://www.artic.edu/iiif/2/ed1b3063-8ce3-d4bc-50cb-b96f13f015e2/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3330,25 +3121,25 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-64724",
-      "title": "The Home of the Heron",
-      "artist": "George Inness",
-      "year": 1893,
+      "id": "artic-97910",
+      "title": "The Advance-Guard, or The Military Sacrifice (The Ambush)",
+      "artist": "Frederic Remington",
+      "year": 1890,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/64724",
-      "image": "https://www.artic.edu/iiif/2/0f2d999d-0173-2935-a6d0-0175bb97b2a9/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/97910",
+      "image": "https://www.artic.edu/iiif/2/f1e03813-f9c7-f4f8-fbe8-a5eeae84fda4/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-68792",
-      "title": "海景",
-      "artist": "George Inness",
-      "year": 1875,
+      "id": "artic-100352",
+      "title": "African Chief",
+      "artist": "Mariano Fortuny y Marsal",
+      "year": 1870,
       "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/68792",
-      "image": "https://www.artic.edu/iiif/2/3d2d0842-312e-8d48-708b-d6adde0777bf/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/100352",
+      "image": "https://www.artic.edu/iiif/2/c54a8b04-9034-37cf-6dbc-13a4f6f17706/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3374,6 +3165,226 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-5304",
+      "title": "Homer Dictating",
+      "artist": "Pier Francesco Mola",
+      "year": 1665,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/5304",
+      "image": "https://www.artic.edu/iiif/2/8eed2fbf-5090-4fb2-8f7a-74e97c8e6eaf/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-16398",
+      "title": "音楽の稽古",
+      "artist": "Jacob Ochtervelt",
+      "year": 1671,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/16398",
+      "image": "https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-21934",
+      "title": "Kitchen Scene",
+      "artist": "ディエゴ・ベラスケス",
+      "year": 1622,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/21934",
+      "image": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-27307",
+      "title": "パストレ夫人と息子",
+      "artist": "ジャック＝ルイ・ダヴィッド",
+      "year": 1792,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/27307",
+      "image": "https://www.artic.edu/iiif/2/72227c9e-413c-8930-477d-5a90e0a2123c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-51577",
+      "title": "白いテーブルクロス",
+      "artist": "Jean Siméon Chardin",
+      "year": 1732,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/51577",
+      "image": "https://www.artic.edu/iiif/2/7085f5ee-b5da-bd9f-e8f9-b692be466ea0/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-57048",
+      "title": "The Old Temple",
+      "artist": "Hubert Robert",
+      "year": 1788,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/57048",
+      "image": "https://www.artic.edu/iiif/2/00fdacbb-872a-1091-3272-39967374ec07/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-75507",
+      "title": "静物　テーブルの一隅",
+      "artist": "アンリ・ファンタン＝ラトゥール",
+      "year": 1873,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/75507",
+      "image": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-81505",
+      "title": "Lion Hunt",
+      "artist": "ウジェーヌ・ドラクロワ",
+      "year": 1861,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/81505",
+      "image": "https://www.artic.edu/iiif/2/1299b0e5-6a3d-8039-087b-35bf03caea1a/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-81512",
+      "title": "Interrupted Reading",
+      "artist": "ジャン＝バティスト＝カミーユ・コロー",
+      "year": 1875,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/81512",
+      "image": "https://www.artic.edu/iiif/2/1c2d32a7-790c-501a-e124-00f28cf5052d/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-84076",
+      "title": "カフェの歌手",
+      "artist": "エドガー・ドガ",
+      "year": 1879,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/84076",
+      "image": "https://www.artic.edu/iiif/2/a867af78-9a29-c75b-33ab-2f21a2d92b3f/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-87467",
+      "title": "Édouard Manet",
+      "artist": "アンリ・ファンタン＝ラトゥール",
+      "year": 1867,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/87467",
+      "image": "https://www.artic.edu/iiif/2/dd4f9115-150c-2f1a-0f37-50899553d6b4/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-109926",
+      "title": "風景：森を見下ろす窓",
+      "artist": "Édouard Vuillard",
+      "year": 1899,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/109926",
+      "image": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111317",
+      "title": "アメデー・ダヴィッド、パストレ伯爵",
+      "artist": "ジャン＝オーギュスト＝ドミニク・アングル",
+      "year": 1826,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111317",
+      "image": "https://www.artic.edu/iiif/2/8d119fd0-2f57-f20e-a3f5-a573904001e9/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111559",
+      "title": "雄羊に乗る少年",
+      "artist": "Francisco José de Goya y Lucientes",
+      "year": 1787,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111559",
+      "image": "https://www.artic.edu/iiif/2/e54a695c-16df-cf45-9dd4-b517e8c32cc3/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111620",
+      "title": "The Abduction of the Sabine Women",
+      "artist": "Luca Giordano",
+      "year": 1680,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111620",
+      "image": "https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-120172",
+      "title": "Penitent Saint Peter",
+      "artist": "Jusepe de Ribera",
+      "year": 1632,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/120172",
+      "image": "https://www.artic.edu/iiif/2/d51eb11c-da63-0888-0a59-6a5ef0631142/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-76571",
+      "title": "View of Cotopaxi",
+      "artist": "フレデリック・エドウィン・チャーチ",
+      "year": 1857,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/76571",
+      "image": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-80499",
+      "title": "Dorothea and Francesca",
+      "artist": "Cecilia Beaux",
+      "year": 1898,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/80499",
+      "image": "https://www.artic.edu/iiif/2/ed1b3063-8ce3-d4bc-50cb-b96f13f015e2/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-64724",
+      "title": "The Home of the Heron",
+      "artist": "George Inness",
+      "year": 1893,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/64724",
+      "image": "https://www.artic.edu/iiif/2/0f2d999d-0173-2935-a6d0-0175bb97b2a9/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-68792",
+      "title": "海景",
+      "artist": "George Inness",
+      "year": 1875,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/68792",
+      "image": "https://www.artic.edu/iiif/2/3d2d0842-312e-8d48-708b-d6adde0777bf/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-5349",
       "title": "ニューイングランドの岬",
       "artist": "Childe Hassam",
@@ -3382,17 +3393,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/5349",
       "image": "https://www.artic.edu/iiif/2/f72dbf42-8655-8788-d899-9e87a0466d28/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-97910",
-      "title": "The Advance-Guard, or The Military Sacrifice (The Ambush)",
-      "artist": "Frederic Remington",
-      "year": 1890,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/97910",
-      "image": "https://www.artic.edu/iiif/2/f1e03813-f9c7-f4f8-fbe8-a5eeae84fda4/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3451,17 +3451,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-16542",
-      "title": "ヴァランジュヴィルの税関",
-      "artist": "クロード・モネ",
-      "year": 1897,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16542",
-      "image": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-16560",
       "title": "積み藁（雪の効果、曇り日）",
       "artist": "クロード・モネ",
@@ -3470,6 +3459,17 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/16560",
       "image": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-16542",
+      "title": "ヴァランジュヴィルの税関",
+      "artist": "クロード・モネ",
+      "year": 1897,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/16542",
+      "image": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3528,72 +3528,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-39542",
-      "title": "アルプスの丘で休む牛",
-      "artist": "Rosa Bonheur",
-      "year": 1885,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/39542",
-      "image": "https://www.artic.edu/iiif/2/efdd5540-5579-8761-fd1d-af318f65a0a6/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-88632",
-      "title": "Madame François Buron",
-      "artist": "ジャック＝ルイ・ダヴィッド",
-      "year": 1769,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/88632",
-      "image": "https://www.artic.edu/iiif/2/77f1c8e3-16c6-1147-f4aa-4cfc8bd3eb8b/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-17161",
-      "title": "Virgil Reading the \"Aeneid\" to Augustus, Octavia, and Livia",
-      "artist": "Jean Baptiste Joseph Wicar",
-      "year": 1790,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/17161",
-      "image": "https://www.artic.edu/iiif/2/2cdaa4b6-c9d0-7230-952b-690b8e1cf4df/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-2179",
-      "title": "男性の肖像",
-      "artist": "Antonio Maria Esquivel",
-      "year": 1843,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/2179",
-      "image": "https://www.artic.edu/iiif/2/371ba960-c86a-ec5b-d5aa-40b510917c4c/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-16633",
-      "title": "ポール＝マルリーのセーヌ川、砂の山",
-      "artist": "アルフレッド・シスレー",
-      "year": 1875,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/16633",
-      "image": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-87515",
-      "title": "ヨブ",
-      "artist": "Spanish",
-      "year": 1630,
-      "century": "〜17世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/87515",
-      "image": "https://www.artic.edu/iiif/2/5403c6fd-fb8b-c22c-abaa-9c30eb3710f4/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-11434",
       "title": "洗礼者ヨハネの首を持つサロメ",
       "artist": "Guido Reni",
@@ -3602,28 +3536,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/11434",
       "image": "https://www.artic.edu/iiif/2/8eccb189-92f3-353a-3337-c0778c2680d9/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-64729",
-      "title": "ターポンスプリングスの早朝",
-      "artist": "George Inness",
-      "year": 1892,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/64729",
-      "image": "https://www.artic.edu/iiif/2/ef96e79b-f481-8114-0804-4bd39c101983/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-222002",
-      "title": "A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre)",
-      "artist": "Louis Anquetin",
-      "year": 1888,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/222002",
-      "image": "https://www.artic.edu/iiif/2/a7638f95-22e3-5fff-8605-49fd6d8aac79/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3638,25 +3550,47 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-27987",
-      "title": "ジャック・リプシッツとベルト・リプシッツ",
-      "artist": "Amedeo Modigliani",
-      "year": 1916,
-      "century": "20世紀",
+      "id": "artic-891",
+      "title": "道端の小屋、嵐空",
+      "artist": "Jules Dupré",
+      "year": 1865,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/27987",
-      "image": "https://www.artic.edu/iiif/2/7e649536-b186-c3f5-3e6d-0d22d5d798ef/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/891",
+      "image": "https://www.artic.edu/iiif/2/f4d85da1-5c80-3c7b-38cc-bf324d6ce670/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
-      "id": "artic-111428",
-      "title": "泣く哲学者ヘラクレイトス",
-      "artist": "Spanish",
-      "year": 1640,
-      "century": "〜17世紀",
+      "id": "artic-16633",
+      "title": "ポール＝マルリーのセーヌ川、砂の山",
+      "artist": "アルフレッド・シスレー",
+      "year": 1875,
+      "century": "18〜19世紀",
       "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111428",
-      "image": "https://www.artic.edu/iiif/2/43325575-c0a1-67c2-4eb5-5fcabafd098e/full/843,/0/default.jpg",
+      "museumUrl": "https://www.artic.edu/artworks/16633",
+      "image": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-17161",
+      "title": "Virgil Reading the \"Aeneid\" to Augustus, Octavia, and Livia",
+      "artist": "Jean Baptiste Joseph Wicar",
+      "year": 1790,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/17161",
+      "image": "https://www.artic.edu/iiif/2/2cdaa4b6-c9d0-7230-952b-690b8e1cf4df/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-39542",
+      "title": "アルプスの丘で休む牛",
+      "artist": "Rosa Bonheur",
+      "year": 1885,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/39542",
+      "image": "https://www.artic.edu/iiif/2/efdd5540-5579-8761-fd1d-af318f65a0a6/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
@@ -3682,6 +3616,116 @@
       "wikiUrl": null
     },
     {
+      "id": "artic-87515",
+      "title": "ヨブ",
+      "artist": "Spanish",
+      "year": 1630,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/87515",
+      "image": "https://www.artic.edu/iiif/2/5403c6fd-fb8b-c22c-abaa-9c30eb3710f4/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-88632",
+      "title": "Madame François Buron",
+      "artist": "ジャック＝ルイ・ダヴィッド",
+      "year": 1769,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/88632",
+      "image": "https://www.artic.edu/iiif/2/77f1c8e3-16c6-1147-f4aa-4cfc8bd3eb8b/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-109220",
+      "title": "羊飼いへの告知",
+      "artist": "After Jacobo Bassano",
+      "year": 1715,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/109220",
+      "image": "https://www.artic.edu/iiif/2/ec272cba-5f5c-dcc1-00e3-00dfdb042a52/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-110867",
+      "title": "綱渡り師",
+      "artist": "Jean Louis Forain",
+      "year": 1890,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/110867",
+      "image": "https://www.artic.edu/iiif/2/f67d49b0-90a6-7aa3-29ab-77e5d1e9fd9c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111428",
+      "title": "泣く哲学者ヘラクレイトス",
+      "artist": "Spanish",
+      "year": 1640,
+      "century": "〜17世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111428",
+      "image": "https://www.artic.edu/iiif/2/43325575-c0a1-67c2-4eb5-5fcabafd098e/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-111623",
+      "title": "木立",
+      "artist": "Constant Troyon",
+      "year": 1865,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/111623",
+      "image": "https://www.artic.edu/iiif/2/4339f21a-5a1c-8f40-931c-32686eefd8d5/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-222002",
+      "title": "A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre)",
+      "artist": "Louis Anquetin",
+      "year": 1888,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/222002",
+      "image": "https://www.artic.edu/iiif/2/a7638f95-22e3-5fff-8605-49fd6d8aac79/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-2179",
+      "title": "男性の肖像",
+      "artist": "Antonio Maria Esquivel",
+      "year": 1843,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/2179",
+      "image": "https://www.artic.edu/iiif/2/371ba960-c86a-ec5b-d5aa-40b510917c4c/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-64729",
+      "title": "ターポンスプリングスの早朝",
+      "artist": "George Inness",
+      "year": 1892,
+      "century": "18〜19世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/64729",
+      "image": "https://www.artic.edu/iiif/2/ef96e79b-f481-8114-0804-4bd39c101983/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
+      "id": "artic-27987",
+      "title": "ジャック・リプシッツとベルト・リプシッツ",
+      "artist": "Amedeo Modigliani",
+      "year": 1916,
+      "century": "20世紀",
+      "museum": "シカゴ美術館",
+      "museumUrl": "https://www.artic.edu/artworks/27987",
+      "image": "https://www.artic.edu/iiif/2/7e649536-b186-c3f5-3e6d-0d22d5d798ef/full/843,/0/default.jpg",
+      "wikiUrl": null
+    },
+    {
       "id": "artic-59798",
       "title": "翼ある人物",
       "artist": "Abbott Handerson Thayer",
@@ -3704,17 +3748,6 @@
       "wikiUrl": null
     },
     {
-      "id": "artic-111623",
-      "title": "木立",
-      "artist": "Constant Troyon",
-      "year": 1865,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/111623",
-      "image": "https://www.artic.edu/iiif/2/4339f21a-5a1c-8f40-931c-32686eefd8d5/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
       "id": "artic-27138",
       "title": "親切な警告",
       "artist": "Thomas Hicks",
@@ -3723,39 +3756,6 @@
       "museum": "シカゴ美術館",
       "museumUrl": "https://www.artic.edu/artworks/27138",
       "image": "https://www.artic.edu/iiif/2/e1f6ef79-7216-4f19-ac78-a307a2fb4f32/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-891",
-      "title": "道端の小屋、嵐空",
-      "artist": "Jules Dupré",
-      "year": 1865,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/891",
-      "image": "https://www.artic.edu/iiif/2/f4d85da1-5c80-3c7b-38cc-bf324d6ce670/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-110867",
-      "title": "綱渡り師",
-      "artist": "Jean Louis Forain",
-      "year": 1890,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/110867",
-      "image": "https://www.artic.edu/iiif/2/f67d49b0-90a6-7aa3-29ab-77e5d1e9fd9c/full/843,/0/default.jpg",
-      "wikiUrl": null
-    },
-    {
-      "id": "artic-109220",
-      "title": "羊飼いへの告知",
-      "artist": "After Jacobo Bassano",
-      "year": 1715,
-      "century": "18〜19世紀",
-      "museum": "シカゴ美術館",
-      "museumUrl": "https://www.artic.edu/artworks/109220",
-      "image": "https://www.artic.edu/iiif/2/ec272cba-5f5c-dcc1-00e3-00dfdb042a52/full/843,/0/default.jpg",
       "wikiUrl": null
     },
     {
